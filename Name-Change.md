@@ -1,1 +1,0 @@
-This article has been published on our blog: http://blog.mwaysolutions.com/2015/09/10/generator-m-ionic-html5-mobile-app-development-evolved/

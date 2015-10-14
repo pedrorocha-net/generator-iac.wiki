@@ -1,1 +1,0 @@
-This article has been published on our blog: http://blog.mwaysolutions.com/2015/09/21/generator-m-ionic-and-the-search-for-the-holy-grail/

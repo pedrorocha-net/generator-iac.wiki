@@ -1,1 +1,1 @@
-Welcome to the generator-m wiki!
+Welcome to the generator-iac wiki!

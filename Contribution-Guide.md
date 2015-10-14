@@ -1,5 +1,3 @@
-# Before you start
-Make sure you've read our [Mission Statement](https://github.com/mwaylabs/generator-m/wiki/Mission-Statement)!
 
 ## Thank you
 At first. Thank you for trying to make valuable contributions to help us improve the generator. It's people like you who make the whole open source community what it is! <3.
@@ -27,7 +25,7 @@ Once you issue a pull-request, we'll work with you until your changes can be mer
 
 # Getting your hands dirty
 
-1. [fork](https://github.com/mwaylabs/generator-m/fork) our repository [ [github help](https://help.github.com/articles/fork-a-repo/) ]
+1. [fork](https://github.com/pedrorocha-net/generator-iac/fork) our repository [ [github help](https://help.github.com/articles/fork-a-repo/) ]
 1. clone your fork
 1. navigate to your local clone
 1. create an issue branch
