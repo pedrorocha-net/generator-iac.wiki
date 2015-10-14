@@ -48,34 +48,3 @@ Livereloads your application when changing/adding/deleting files to immediately 
 ├──  package.json   - node dependencies configuration
 ├──  README.md      - the generator's README.md
 </pre>
-
-## Testing
-When setting up your project or using the module, controller, service, directive or filter sub-generator, Generator-M-Ionic will automatically generate sample test files for that component. These files can be found in the `test/karma` and `test/protractor` directory respectively. To check if all tests are running properly run:
-
-```sh
-gulp karma
-# and
-gulp protractor
-```
-**Hint**: `gulp watch` and `gulp protractor` cannot be run at the same time.
-
-If you are new to testing your app with protractor, karma and jasmine. Here are some good places to get started:
-
-Articles on **testing angular**
-- AngularJS Developer Guide - [Unit Testing](https://docs.angularjs.org/guide/unit-testing)
-- Smashing Magazine - [Unit Testing In AngularJS](http://www.smashingmagazine.com/2014/10/introduction-to-unit-testing-in-angularjs/)
-  - careful: uses mocha, chai & sinon but we use jasmine. Still worth a look!
-
-**jasmine** website - http://jasmine.github.io/
-
-**protractor** website - http://angular.github.io/protractor/#/
-
-**karma** website - http://karma-runner.github.io/
-
-
-## Guides
-- Setting up and working with [ESLint](https://github.com/pedrorocha-net/generator-iac/tree/master/docs/guides/eslint.md)
-- Working with our [SASS integration](https://github.com/pedrorocha-net/generator-iac/tree/master/docs/guides/sass_integration.md)
-- Using Ionic [CSS or SASS](https://github.com/pedrorocha-net/generator-iac/tree/master/docs/guides/ionic_css_or_sass.md)
-- Managing app [icons and splash screens](https://github.com/pedrorocha-net/generator-iac/tree/master/docs/guides/icons_splash_screens.md). Good for different app configurations (beta, production, ...).
-- The contents of the [`config.xml` can be changed programmatically](https://github.com/pedrorocha-net/generator-iac/tree/master/docs/guides/programmatically_change_configxml.md). Good for continuous integration.
