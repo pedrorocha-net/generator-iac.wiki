@@ -1,0 +1,1 @@
+If you're experiencing difficulties using the generator please refer to the [Troubleshooting](https://github.com/pedrorocha-net/generator-iac/wiki/Troubleshooting) section in our wiki or [create an issue](https://github.com/pedrorocha-net/generator-iac/issues/new)!
