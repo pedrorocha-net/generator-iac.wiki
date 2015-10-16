@@ -1,1 +1,0 @@
-It's a CLI to help you quickly start developing mobile apps with Ionic Framework, using great tools to increase your development productivity while applying some of the best practices known. It uses the following tools for now: Yeoman, Gulp, Bower, AngularJS, Ionic & Cordova. All bundled in an easy to use generator.
