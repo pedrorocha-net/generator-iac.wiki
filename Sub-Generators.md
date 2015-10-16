@@ -1,16 +1,14 @@
-**TODO: change subgenerators for feature based**
-
 #### yo iac:...
-A handy and fast way to create different angular components, handling all the boilerplate for you.
-The `<moduleName>` is optional and defaults to the main module when left blank
+A handy and fast way to create different angular components feature based, handling all the boilerplate for you.
+
 ```sh
-yo iac:constant <constantName> <moduleName>
-yo iac:controller <controllerName> <moduleName>
-yo iac:directive <directiveName> <moduleName>
-yo iac:filter <filterName> <moduleName>
-yo iac:pair <pairName> <moduleName> # creates controller & template
-yo iac:template <templateName> <moduleName>
-yo iac:service <serviceName> <moduleName>
+yo iac:constant <folderName> <constantName> 
+yo iac:controller <folderName> <controllerName>
+yo iac:directive <folderName> <directiveName> 
+yo iac:filter <folderName> <filterName> 
+yo iac:pair <folderName> <pairName>  # creates controller & template
+yo iac:template <folderName> <templateName>
+yo iac:service <folderName> <serviceName>
 ```
 If you have `gulp watch` running, gulp will automatically inject your new files into your application and they will be available right away.
 
